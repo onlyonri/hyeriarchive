@@ -183,3 +183,81 @@ body {
   color: #315f87;
 }
 
+/* ================================
+   HYERI DRAMA COLLECTION
+================================ */
+
+.collection {
+  max-width: 850px;
+  padding: 28px;
+  background: rgba(255,255,255,0.38);
+  border: 1px solid rgba(255,255,255,0.65);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+}
+
+.collection h2 {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+#work-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.work-card {
+  padding: 22px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.65);
+  border: 1px solid rgba(255,255,255,0.8);
+  transition: 0.25s;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 10px 25px rgba(73,125,170,0.12);
+}
+
+.work-year {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #d7ebfc;
+  color: #3976a5;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.work-title {
+  margin-top: 15px;
+  font-size: 19px;
+  color: #315f87;
+}
+
+.work-original {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #829db5;
+}
+
+.work-role {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #dceaf5;
+  font-size: 13px;
+  color: #547b9c;
+}
+
+@media (max-width: 600px) {
+  #work-list {
+    grid-template-columns: 1fr;
+  }
+
+  .collection {
+    padding: 18px;
+  }
+}
+
